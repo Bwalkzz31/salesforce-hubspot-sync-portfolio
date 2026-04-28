@@ -1,4 +1,3 @@
-# salesforce-hubspot-sync-portfolio
 # 🔄 Salesforce ↔ HubSpot Sync Portfolio  
 A professional API integration case study demonstrating a full bidirectional CRM sync pipeline between **Salesforce** and **HubSpot**.  
 This project highlights real‑world API architecture, JSON transformation, webhook security, conflict resolution, and AI‑assisted evaluation.
